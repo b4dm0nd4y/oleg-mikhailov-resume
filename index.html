@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oleg Mikhailov - Resume</title>
+    <!-- Use Tailwind CSS for easy and responsive styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6; /* Light gray background */
+        }
+        /* Custom styles for the resume container to look good on screen and for print */
+        .resume-container {
+            max-width: 21cm; /* A4 width */
+            min-height: 29.7cm; /* A4 height */
+            margin: 2rem auto;
+            background: #ffffff;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            border-radius: 0.5rem;
+            padding: 2rem;
+        }
+
+        /* Print-specific styles to ensure a clean PDF output */
+        @media print {
+            body {
+                background: none;
+                margin: 0;
+                padding: 0;
+            }
+            .resume-container {
+                box-shadow: none;
+                margin: 0;
+                padding: 1.5cm; /* Adjust padding for print margins */
+                border-radius: 0;
+                max-width: 100%;
+                min-height: auto;
+                /* Explicitly enforce flexbox for print */
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between; /* Distribute space between columns */
+                align-items: flex-start; /* Align items to the top */
+                flex-wrap: nowrap; /* Prevent wrapping onto a new line */
+            }
+            /* Ensure the columns maintain their widths in print */
+            .resume-container > div {
+                box-sizing: border-box; /* Include padding/border in width */
+                flex: 0 0 auto; /* Don't grow, don't shrink, base on content/width */
+            }
+            .lg\:w-4\/5 { width: 65%; } /* Slightly adjusted width for left column */
+            .lg\:w-2\/5 { width: 32%; } /* Slightly adjusted width for right column */
+            .lg\:space-x-8 { margin-left: 2%; margin-right: 1%; } /* Add space between columns */
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container flex flex-col lg:flex-row space-y-8 lg:space-y-0 lg:space-x-8 text-gray-800">
+        <!-- Main content section (left column) -->
+        <div class="lg:w-4/5">
+            <header class="flex items-center space-x-4 mb-8">
+                <!-- Profile picture placeholder -->
+                <div class="w-16 h-16 rounded-full bg-gray-300 flex items-center justify-center overflow-hidden">
+                    <!-- Replaced local image path with a placeholder URL -->
+                    <img src="https://placehold.co/100x100/e5e7eb/4b5563?text=Photo" alt="Profile" class="w-full h-full object-cover">
+                </div>
+                <div>
+                    <h1 class="text-3xl font-bold text-gray-900">Олег Михайлов</h1>
+                    <h2 class="text-xl font-medium text-gray-600">Data Scientist</h2>
+                </div>
+            </header>
+
+            <!-- Profile section -->
+            <section class="mb-8">
+                <h3 class="text-xl font-bold border-b-2 border-gray-300 pb-2 mb-4 flex items-center">
+                    <span class="mr-2">👤</span> Profile
+                </h3>
+                <p class="text-sm leading-relaxed">
+                    Data Scientist c 3+ годами опыта и акцентом на работу с LLM, RAG, AI Agents, трансформерами и production-ready ML решениями. Разрабатываю разнохарактерные и мультимодальные end-to-end пайплайны. Работаю с разноплановыми LLM моделями. Создаю продвинутые мультизадачные RAG решения (graph, hybrid, adaptive, self, corrective, agentic). Разрабатываю сингл- и мульти-агентные системы, используя принципы Context Engineering.
+                </p>
+            </section>
+
+            <!-- Tech-Stack section -->
+            <section class="mb-8">
+                <h3 class="text-xl font-bold border-b-2 border-gray-300 pb-2 mb-4 flex items-center">
+                    <span class="mr-2">⚙️</span> Tech-Stack
+                </h3>
+                <p class="text-sm leading-relaxed">
+                    Bash, Python, LangChain, LangGraph, Peft, HuggingFace API, Transformers, VLLM, Qdrant, DeepEval, Sqlalchemy, FastApi, Aiogram3, Docker, scikit-learn, Spacy, OpenCV, MCP and more...
+                </p>
+            </section>
+
+            <!-- Employment History section -->
+            <section class="mb-8">
+                <h3 class="text-xl font-bold border-b-2 border-gray-300 pb-2 mb-4 flex items-center">
+                    <span class="mr-2">&#128188;</span> Last Employment's
+                </h3>
+                
+                <div class="mb-6">
+                    <h4 class="font-semibold text-base">Data Scientist at SmartBite <span class="text-gray-500 font-normal text-sm">(16 месяцев)</span></h4>
+                    <ul class="list-disc pl-5 text-sm space-y-1 mt-2">
+                        <li>Feature Importance (classic ML & SHAP)</li>
+                        <li>Решение NLP задач (rule-based и дообучение BERT моделей)</li>
+                        <li>Работа с LLM (fine-tuning, ускорение, tools, context engineering)</li>
+                        <li>Участие в разработке структуры проекта, распределение обязанностей в команде</li>
+                        <li>Создание продвинутой системы семантического поиска</li>
+                        <li>Разработка и внедрение STT, TTS, OCR пайплайнов</li>
+                        <li>Разработка мульти-агентных пайплайнов</li>
+                        <li>Интеграция мультимодальных моделей (LLaVA)</li>
+
+                        <li>Провел анализ токенизации, это улучшило качества embeding'ов и  улучшило работу Bert-like моделей</li>
+                        <li>Автоматизировал разметку данных</li>
+                        <li>Построил 5+ мультимодальных систем</li>
+                        <li>Перевел часть пайплайнов в парадигму агентов, улучшив метрики качества и облегчило затраты ресурсов</li>
+                        <li>Унифицировал workflow через HuggingFace Trainer API</li>
+                        <li>Улучшил поиск (Query Reformulation и Re-Ranking)</li>
+                    </ul>
+                </div>
+
+                <div class="mb-6">
+                    <h4 class="font-semibold text-base">Data Scientist at ironhide games <span class="text-gray-500 font-normal text-sm">(9 месяцев)</span></h4>
+                    <ul class="list-disc pl-5 text-sm space-y-1 mt-2">
+                        <li>Квантизация и дообучение LLM моделей (QLoRa)</li>
+                        <li>Построение RAG пайплайнов, начиная со сбора данных</li>
+                        <li>Создание мульти-агентных решений</li>
+                        <li>Улучшил интерактивность системы добавив LlaVa модель</li>
+                        <li>Поднял уровень качества и скорость LLM модели</li>
+                        <li>Добавил Query-Reformulation, Re-Ranking и Hybrid Search это привело к улучшению метрик RAG системы</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold text-base">Data Scientist at book24 <span class="text-gray-500 font-normal text-sm">(13 месяцев)</span></h4>
+                    <ul class="list-disc pl-5 text-sm space-y-1 mt-2">
+                        <li>Сменил вектор решения проблемы классификации с Classic-ML на Transformers, это привело к значительному улучшению метрик</li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+
+        <!-- Sidebar section (right column) -->
+        <div class="lg:w-2/5 lg:pt-[82px]">
+            <!-- Details section -->
+            <section class="mb-8">
+                <h3 class="text-xl font-bold border-b-2 border-gray-300 pb-2 mb-4">📞 Details</h3>
+                <div class="text-sm space-y-1">
+                    <p>Москва</p>
+                    <p>Россия</p>
+                    <p>+79268833125</p>
+                    <p>tg: t.me/o_hhhhhh</p>
+                </div>
+            </section>
+
+            <!-- Skills section -->
+            <section class="mb-8">
+                <h3 class="text-xl font-bold border-b-2 border-gray-300 pb-2 mb-4">💡 Skills</h3>
+                <div class="text-sm space-y-2">
+                    <div>
+                        <p>Classic ML</p>
+                        <p>Computer Vision</p>
+                    </div>
+                    <div>
+                        <p>NLP<p>
+                        <p>Ai Agents</p>
+                    </div>
+                    <div>
+                        <p>Context Engineering<p>
+                        <p>Prompt Engineering</p>
+                    </div>
+                    <div>
+                        <p>RAG</p>
+                        <p>QLoRa</p>
+                    </div>
+                    <div>
+                        <p>VLLM<p>
+                        <p>Векторные БД</p>
+                    </div>
+                    <div>
+                        <p>Agent protocols</p>
+                        <p>LLM, RAG, agents evaluation</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Languages section -->
+            <section class="mb-8">
+                <h3 class="text-xl font-bold border-b-2 border-gray-300 pb-2 mb-4">🌍 Languages</h3>
+                <div class="text-sm space-y-1">
+                    <p>Английский — C1 — Продвинутый</p>
+                    <p>Русский — Родной</p>
+                </div>
+            </section>
+
+            <!-- Education section -->
+            <section class="mb-8">
+                <h3 class="text-xl font-bold border-b-2 border-gray-300 pb-2 mb-4"> 🎓Education</h3>
+                <div class="text-sm space-y-2">
+                    <div>
+                        <h4 class="font-semibold">Elbrus Bootcamp</h4>
+                        <p>DataScience</p>
+                        <p class="text-gray-500">2022</p>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold">HTML Academy</h4>
+                        <p>Full-stack developer</p>
+                        <p class="text-gray-500">2018</p>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold">Московский финансово-юридический университет</h4>
+                        <p>Реклама и Связи С Общественностью</p>
+                        <p class="text-gray-500">2014</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+</html>
